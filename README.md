@@ -5,6 +5,7 @@ A project repository for crush_digit.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `crush_digit.py`
 - `furry/`
 - `fury/`
